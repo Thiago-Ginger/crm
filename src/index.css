@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    @apply bg-gradient-to-br from-ginger-50 via-white to-ginger-100 text-gray-800;
+    font-family: theme('fontFamily.sans');
+  }
+}
+
+@layer components {
+  .glass { @apply bg-white/70 backdrop-blur-md shadow-soft border border-white/40; }
+  .btn { @apply inline-flex items-center gap-2 rounded-lg px-3 py-2 font-medium transition-colors; }
+  .btn-primary { @apply btn bg-ginger-500 text-white hover:bg-ginger-600; }
+  .btn-secondary { @apply btn bg-ginger-100 text-ginger-700 hover:bg-ginger-200; }
+  .pill { @apply px-2 py-1 rounded-full text-xs font-medium; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
